@@ -1,0 +1,22 @@
+export const kreme = [
+    { sifra: 1,  naziv: 'CBD Krema za lice 50mg - konoplja, aloe vera, vitamin E',                        kategorija: 'Lice',      kolicinaCBD: 50,  volumen: 50,  dostupna: true },
+    { sifra: 2,  naziv: 'CBD Krema za sportase 100mg - konoplja, mentol, arnika',                         kategorija: 'Tijelo',    kolicinaCBD: 100, volumen: 100, dostupna: true },
+    { sifra: 3,  naziv: 'CBD Serum za lice 200mg - konoplja, hijaluronska kiselina, niacinamid',          kategorija: 'Lice',      kolicinaCBD: 200, volumen: 50,  dostupna: true },
+    { sifra: 4,  naziv: 'CBD Krema oko ociju 30mg - konoplja, kofein, retinol',                           kategorija: 'Lice',      kolicinaCBD: 30,  volumen: 30,  dostupna: true },
+    { sifra: 5,  naziv: 'CBD Hidratantna krema za tijelo 150mg - konoplja, shea maslac, kokosovo ulje',   kategorija: 'Tijelo',    kolicinaCBD: 150, volumen: 200, dostupna: true },
+    { sifra: 6,  naziv: 'CBD Krema za suhu kozu 200mg - konoplja, glicerin, jojoba ulje',                 kategorija: 'Tijelo',    kolicinaCBD: 200, volumen: 150, dostupna: false },
+    { sifra: 7,  naziv: 'CBD Krema za ruke 75mg - konoplja, lanolin, vitamin C',                          kategorija: 'Tijelo',    kolicinaCBD: 75,  volumen: 75,  dostupna: true },
+    { sifra: 8,  naziv: 'CBD Krema za noge 100mg - konoplja, urea, pepermint',                            kategorija: 'Tijelo',    kolicinaCBD: 100, volumen: 100, dostupna: true },
+    { sifra: 9,  naziv: 'CBD Krema za zglobove 300mg - konoplja, kurkuma, dumbir',                        kategorija: 'Bolovi',    kolicinaCBD: 300, volumen: 100, dostupna: true },
+    { sifra: 10, naziv: 'CBD Krema za misice 250mg - konoplja, kamfor, eukaliptus',                       kategorija: 'Bolovi',    kolicinaCBD: 250, volumen: 100, dostupna: true },
+    { sifra: 11, naziv: 'CBD Sportska krema za oporavak 400mg - konoplja, arnika, ledena trava',          kategorija: 'Bolovi',    kolicinaCBD: 400, volumen: 150, dostupna: false },
+    { sifra: 12, naziv: 'CBD Krema za suncanje SPF 30 - konoplja, titan dioksid, vitamin D',              kategorija: 'Suncanje',  kolicinaCBD: 0,   volumen: 150, dostupna: true },
+    { sifra: 13, naziv: 'CBD After Sun krema 150mg - konoplja, aloe vera, D-panthenol',                   kategorija: 'Suncanje',  kolicinaCBD: 150, volumen: 200, dostupna: true },
+    { sifra: 14, naziv: 'CBD Krema za samotamnjenje 100mg - konoplja, DHA, beta-karoten',                 kategorija: 'Suncanje',  kolicinaCBD: 100, volumen: 150, dostupna: false },
+    { sifra: 15, naziv: 'CBD Krema za bebe 25mg - konoplja, kamilica, cink oksid',                        kategorija: 'Njega',     kolicinaCBD: 25,  volumen: 100, dostupna: true },
+    { sifra: 16, naziv: 'CBD Anti-age krema 175mg - konoplja, kolagen, Q10',                              kategorija: 'Lice',      kolicinaCBD: 175, volumen: 50,  dostupna: true },
+    { sifra: 17, naziv: 'CBD Krema za osjetljivu kozu 50mg - konoplja, bisabolol, panthenol',             kategorija: 'Njega',     kolicinaCBD: 50,  volumen: 100, dostupna: true },
+    { sifra: 18, naziv: 'CBD Krema za ekcem 200mg - konoplja, avokado ulje, cajevac',                     kategorija: 'Njega',     kolicinaCBD: 200, volumen: 100, dostupna: true },
+    { sifra: 19, naziv: 'CBD Uljana krema za kosu 100mg - konoplja, keratin, arganovo ulje',              kategorija: 'Kosa',      kolicinaCBD: 100, volumen: 150, dostupna: true },
+    { sifra: 20, naziv: 'CBD Krema za usne 15mg - konoplja, pcelinji vosak, shea maslac',                 kategorija: 'Njega',     kolicinaCBD: 15,  volumen: 15,  dostupna: true }
+]
